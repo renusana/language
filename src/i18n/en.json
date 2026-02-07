@@ -1,0 +1,12 @@
+{
+    "home": "Home",
+    "about": "About",
+    "service": "Service",
+    "faq": "FAQ",
+    "support": "Support",
+    "login": "Login",
+    "signup": "Signup",
+    "welcome": "Welcome to our website!",
+    "description": "This is a multi-language website example.",
+    "date_today": "Today's date: {{date}}"
+}
